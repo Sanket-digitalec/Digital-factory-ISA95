@@ -10,11 +10,6 @@ The project demonstrates how legacy and modern heavy machining centers (**CNC, V
 
 ---
 
-## Live Interactive Demo (GitHub Pages)
-
-Once you enable GitHub Pages on this repository (with `index.html` in the root), your live demo will be available at:
-`https://Sanket-digitalec.github.io/Digital-factory-ISA95/`
-
 ### Included Interactive Dashboards (`index.html`)
 1. **Master ISA-95 Architecture & Closed-Loop Workflow:** Interactive Purdue Model diagram paired with a 6-step job lifecycle trace.
 2. **Plant Executive OEE & SAP WIP Dashboard (Level 4):** Real-time plant OEE, Welding Arc-On Time %, and SAP Work Order / Material Heat Number tracking.
