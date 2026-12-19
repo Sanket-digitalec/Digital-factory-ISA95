@@ -1,11 +1,10 @@
-# Digital Factory — ISA-95 Edge-to-Cloud Architecture & Multi-Dashboard Suite
-
+# Digital Factory — ISA-95 Edge-to-Cloud Architecture
 [![ISA-95](https://img.shields.io/badge/Architecture-ISA--95%20%2F%20Purdue%20Model-0284c7.svg)](#)
 [![Security](https://img.shields.io/badge/OT%20Security-IEC%2062443%20Zero--Trust-dc2626.svg)](#)
 [![Edge](https://img.shields.io/badge/Industrial%20Edge-Litmus%20Edge%20%7C%20Node--RED%20%7C%20MQTT%20UNS-4f46e5.svg)](#)
 [![Cloud](https://img.shields.io/badge/Cloud%20Platform-Azure%20IoT%20Hub%20%7C%20AssetNXT-0d9488.svg)](#)
 
-An end-to-end **Industrial IoT (IIoT) & Smart Manufacturing reference architecture** and interactive **6-view web command center** designed for a manufacturing facility with **140+ connected shop-floor assets**.
+An end-to-end **Industrial IoT (IIoT) & Smart Manufacturing reference architecture** designed for a manufacturing facility with **140+ connected shop-floor assets**.
 
 The project demonstrates how legacy and modern heavy machining centers (**CNC, VTL, Deep Hole Drilling**) and welding systems (**Automatic SAW, Orbital TIG, Semi-Automatic MIG/TIG**) are securely integrated with **Azure IoT Hub (AssetNXT)**, **SAP ERP**, **QMS**, and **SAP PM** using an **Industrial DMZ (IDMZ)** and an ISA-95 **Unified Namespace (UNS)**.
 
@@ -14,7 +13,7 @@ The project demonstrates how legacy and modern heavy machining centers (**CNC, V
 ## Live Interactive Demo (GitHub Pages)
 
 Once you enable GitHub Pages on this repository (with `index.html` in the root), your live demo will be available at:
-`https://<your-github-username>.github.io/<repository-name>/`
+`https://Sanket-digitalec.github.io/Digital-factory-ISA95/`
 
 ### Included Interactive Dashboards (`index.html`)
 1. **Master ISA-95 Architecture & Closed-Loop Workflow:** Interactive Purdue Model diagram paired with a 6-step job lifecycle trace.
